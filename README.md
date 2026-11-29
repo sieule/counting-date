@@ -37,7 +37,7 @@ counting-date/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lemasieu/counting-date.git
+   git clone https://github.com/sieule/counting-date.git
    ```
 2. **Navigate to the project folder**
    ```bash
